@@ -1,0 +1,1 @@
+Upload your final approved executive resume PDF into this folder and name it resume.pdf. The website download button points to assets/resume.pdf.
