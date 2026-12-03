@@ -1,28 +1,35 @@
-# Executive Portfolio — Srinivasa Chary Rayabandi
+# Srinivasa Chary Rayabandi — Executive Portfolio
 
-This repository contains a responsive executive portfolio website and a PDF executive profile.
+**Building, Transforming & Scaling Global Technology Operations**
 
-## Publish with GitHub Pages
+Executive portfolio website hosted with GitHub Pages.
 
-1. Sign in to GitHub as **sriinivasachary-rayabandi**.
-2. Create a **Public** repository named exactly **sriinivasachary-rayabandi.github.io**.
-3. Upload every file and folder from this package to the repository root:
-   - `index.html`
-   - `styles.css`
-   - `resume.pdf`
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch **main** and folder **/(root)**, then Save.
-7. Wait for deployment. Your site should appear at **https://sriinivasachary-rayabandi.github.io**.
+## Publish the website
+
+1. Create a **public** GitHub repository named exactly:
+   `sriinivasachary-rayabandi.github.io`
+2. Upload all files and folders from this website folder to the repository root.
+3. In the repository, open **Settings → Pages**.
+4. Under **Build and deployment**, select **Deploy from a branch**.
+5. Choose branch `main` and folder `/ (root)`, then save.
+6. Wait for the deployment to complete. The site URL will be:
+   https://sriinivasachary-rayabandi.github.io
+
+## Add your resume PDF
+
+Copy your final, approved executive resume PDF into the `assets` folder and name it:
+
+`resume.pdf`
+
+The website's Download Executive Resume button links to `assets/resume.pdf`.
 
 ## Before publishing
 
-- Replace the LinkedIn homepage link in `index.html` with your exact LinkedIn profile URL.
-- Review all dates, metrics and wording in `resume.pdf` and on the website.
-- Confirm that you are comfortable making the resume and career information public.
-- Do not publish private or confidential employer information.
-- You can replace `resume.pdf` with a role-specific resume at any time, keeping the same filename.
+- Verify all career dates, titles, metrics and claims.
+- Confirm that the resume contains no confidential or personal information you do not want public.
+- Confirm the LinkedIn URL and profile details.
+- GitHub Pages websites are public. Do not upload private documents or personal identifiers.
 
-## Update the website
+## Customize
 
-Edit `index.html` for content and `styles.css` for design. Commit changes to the `main` branch; GitHub Pages will redeploy automatically.
+Edit `index.html` to update the profile, achievements, career history, credentials or links.
