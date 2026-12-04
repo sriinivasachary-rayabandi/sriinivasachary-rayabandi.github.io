@@ -1,4 +1,4 @@
-# Srinivasa Chary Rayabandi — Executive Portfolio
+# Srinivasa Chary Rayabandi — Executive Profile
 
 **Building, Transforming & Scaling Global Technology Operations**
 
@@ -33,3 +33,10 @@ The website's Download Executive Resume button links to `assets/resume.pdf`.
 ## Customize
 
 Edit `index.html` to update the profile, achievements, career history, credentials or links.
+
+## Let's Connect
+
+Interested in discussing GCC leadership, enterprise transformation,
+global technology operations, or advisory engagements?
+
+[**Schedule a Meeting with Srini →**](YOUR-CALENDLY-BOOKING-URL)
