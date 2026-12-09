@@ -10,20 +10,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--navy:#101b2d;--navy2:#172943;--blue:#31577f;--gold:#c7a46a;--ink:#182437;--muted:#627187;--line:#e2e8ef;--paper:#f5f7fa;--white:#fff}
+    :root{color-scheme:light;--navy:#ffffff;--navy2:#f1f4f8;--blue:#234b73;--gold:#986b2d;--ink:#172235;--muted:#536277;--line:#d8e0e9;--paper:#ffffff;--white:#fff}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 "DM Sans",Arial,sans-serif}
     h1,h2,h3,.brand,.stat strong{font-family:Manrope,"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
-    .top{background:var(--navy);color:#fff}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid #ffffff1c}
-    .brand{font-size:13px;letter-spacing:.11em;font-weight:800}.navlinks{display:flex;gap:26px;color:#c7d2df;font-size:12px;font-weight:600}.navlinks a:hover{color:#fff}
+    .top{background:#f1f5f9;color:#172235;border-bottom:1px solid #d8e0e9}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid #d8e0e9}
+    .brand{font-size:13px;letter-spacing:.11em;font-weight:800}.navlinks{display:flex;gap:26px;color:#40516a;font-size:12px;font-weight:600}.navlinks a:hover{color:#10233d}
     .hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:76px;align-items:center;padding:76px 0 86px}
     .eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;color:var(--gold);font-weight:800}
     h1{font-size:clamp(40px,5.4vw,67px);line-height:1.08;letter-spacing:-.055em;margin:18px 0 22px;max-width:790px}
-    .hero-sub{font-size:19px;line-height:1.65;color:#d4deea;max-width:760px;margin:0}
-    .position{margin-top:21px;color:#fff;font-size:13px;font-weight:700;letter-spacing:.025em}
-    .hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0 31px}.tag{border:1px solid #52637a;border-radius:3px;padding:6px 10px;color:#dce5ef;font-size:11px}
-    .actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:4px;font-size:12px;font-weight:800;letter-spacing:.025em}.btn-light{background:#fff;color:var(--navy)}.btn-outline{border:1px solid #8190a5;color:#fff}
+    .hero-sub{font-size:19px;line-height:1.65;color:#40516a;max-width:760px;margin:0}
+    .position{margin-top:21px;color:#172235;font-size:13px;font-weight:700;letter-spacing:.025em}
+    .hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0 31px}.tag{border:1px solid #c5d0dd;border-radius:3px;padding:6px 10px;color:#34465d;font-size:11px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:4px;font-size:12px;font-weight:800;letter-spacing:.025em}.btn-light{background:#14263f;color:#fff}.btn-outline{border:1px solid #718198;color:#243850}
     .portrait-wrap{position:relative}.portrait{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 34%;border-radius:5px;box-shadow:22px 22px 0 #c7a46a30}
-    .portrait-caption{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#b9c6d5;margin-top:18px;text-align:right}
+    .portrait-caption{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#596a80;margin-top:18px;text-align:right}
     .proofbar{background:#fff;border-bottom:1px solid var(--line)}.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:24px 0}.proof{padding:4px 25px;border-right:1px solid var(--line)}.proof:first-child{padding-left:0}.proof:last-child{border:0}.proof strong{display:block;font:800 25px Manrope;color:var(--navy);letter-spacing:-.04em}.proof span{font-size:11px;color:var(--muted)}
     main{padding:76px 0}.section{margin-bottom:82px}.section-head{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:start;margin-bottom:30px}.section-label{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:800;padding-top:9px}.section h2{font-size:clamp(27px,3.2vw,39px);letter-spacing:-.045em;line-height:1.2;margin:0;max-width:800px}.lead{font-size:17px;color:#4f5e72;max-width:870px;margin:0 0 30px}
     .impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.impact{background:#fff;border:1px solid var(--line);padding:23px 23px 25px;min-height:154px}.impact strong{display:block;font:800 31px Manrope;color:var(--navy);letter-spacing:-.05em}.impact span{display:block;color:var(--muted);font-size:12px;line-height:1.5;margin-top:8px}
@@ -31,7 +31,7 @@
     .career{border-top:1px solid var(--line)}.career-row{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:23px 0;border-bottom:1px solid var(--line)}.career-date{font-size:10px;letter-spacing:.1em;color:var(--blue);font-weight:800;padding-top:4px}.career h3{font-size:16px;margin:0 0 3px}.career .role{font-size:12px;font-weight:700;color:#47576c}.career p{font-size:12px;color:var(--muted);margin:8px 0 0;max-width:800px}
     .cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cred{background:#fff;border:1px solid var(--line);padding:25px}.cred h3{font-size:16px;margin:0 0 14px}.pills{display:flex;flex-wrap:wrap;gap:8px}.pill{background:#f6f8fa;border:1px solid var(--line);padding:7px 10px;font-size:11px;color:#44546a}.cred p{font-size:12px;color:var(--muted);margin:12px 0 0}
     .recognition{display:grid;grid-template-columns:1fr 1fr;gap:16px}.recognition div{padding:19px 20px;background:#fff;border-left:3px solid var(--gold);font-size:12px;color:#4f5e72}
-    .contact{background:var(--navy);color:#fff;padding:42px 46px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contact h2{font-size:clamp(25px,3vw,35px);max-width:650px;margin:8px 0}.contact p{font-size:13px;color:#cbd5e1;margin:0}.contact-actions{display:flex;flex-direction:column;gap:10px;min-width:190px}
+    .contact{background:#edf2f7;color:#172235;border:1px solid #d6dfe9;padding:42px 46px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contact h2{font-size:clamp(25px,3vw,35px);max-width:650px;margin:8px 0}.contact p{font-size:13px;color:#4b5c72;margin:0}.contact-actions{display:flex;flex-direction:column;gap:10px;min-width:190px}
     footer{padding:26px 0;color:#8793a3;font-size:10px;letter-spacing:.04em}footer .foot{display:flex;justify-content:space-between;gap:20px}
     @media(max-width:800px){.hero{grid-template-columns:1fr 245px;gap:35px;padding:55px 0}.proof-grid{grid-template-columns:repeat(2,1fr);row-gap:18px}.proof:nth-child(2){border:0}.proof:nth-child(3){padding-left:0}.section-head{grid-template-columns:1fr;gap:8px}.impact-grid,.cap-grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:600px){.wrap{width:min(100% - 32px,1160px)}.nav{height:65px}.navlinks{display:none}.brand{font-size:11px}.hero{grid-template-columns:1fr;gap:28px;padding:42px 0 52px}.portrait-wrap{grid-row:1;max-width:230px}.portrait{aspect-ratio:1/1;object-position:center 30%}.portrait-caption{text-align:left}.hero-sub{font-size:16px}.proof-grid{padding:19px 0}.proof{padding:4px 12px}.proof strong{font-size:22px}.impact-grid,.cap-grid,.cred-grid,.recognition{grid-template-columns:1fr}.impact{min-height:0}.career-row{grid-template-columns:1fr;gap:5px;padding:19px 0}.contact{padding:30px 24px;display:block}.contact-actions{margin-top:22px}.contact-actions .btn{width:100%}main{padding:52px 0}.section{margin-bottom:60px}footer .foot{display:block}footer .foot span{display:block;margin-top:6px}}
@@ -69,8 +69,8 @@
 
 <div class="proofbar">
   <div class="wrap proof-grid">
-    <div class="proof"><strong>75+</strong><span>Enterprise application transitions</span></div>
-    <div class="proof"><strong>30% → 70%</strong><span>Vendor-to-captive delivery mix</span></div>
+    <div class="proof"><strong>150 → 1,000+</strong><span>Ford India GCC scale</span></div>
+    <div class="proof"><strong>6 → 200+</strong><span>Delivery capability scaled</span></div>
     <div class="proof"><strong>$25M</strong><span>Annual services portfolio</span></div>
     <div class="proof"><strong>$15M+</strong><span>Operational savings &amp; optimization</span></div>
   </div>
@@ -90,12 +90,14 @@
   <section class="section" id="impact">
     <div class="section-head"><div class="section-label">02 / Enterprise impact</div><h2>Leadership measured through scale, control and outcomes.</h2></div>
     <div class="impact-grid">
-      <div class="impact"><strong>200+</strong><span>Technology delivery capability scaled from an initial team of six.</span></div>
+      <div class="impact"><strong>150 → 1,000+</strong><span>Ford India GCC professionals — contributed to scaling the organization.</span></div>
+      <div class="impact"><strong>6 → 200+</strong><span>Technology delivery capability scaled.</span></div>
       <div class="impact"><strong>150+</strong><span>Cross-functional technology organization led across global delivery environments.</span></div>
       <div class="impact"><strong>500+</strong><span>Professionals onboarded to support capability and delivery growth.</span></div>
-      <div class="impact"><strong>75+</strong><span>Enterprise application transitions and 40+ workstreams delivered.</span></div>
-      <div class="impact"><strong>20+</strong><span>Vendor-to-captive and strategic transition programs across global operations.</span></div>
-      <div class="impact"><strong>$25M</strong><span>Annual services portfolio oversight, with $15M+ cumulative operational savings and optimization impact.</span></div>
+      <div class="impact"><strong>75+</strong><span>Enterprise application transitions.</span></div>
+      <div class="impact"><strong>20+</strong><span>Transition and transformation programs.</span></div>
+      <div class="impact"><strong>$25M</strong><span>Annual services portfolio.</span></div>
+      <div class="impact"><strong>$15M+</strong><span>Cumulative operational savings and optimization.</span></div>
     </div>
     <p style="font-size:10px;color:#78869a;margin:13px 0 0">Selected career outcomes; scope and metrics reflect roles held across multiple organizations and programs.</p>
   </section>
