@@ -1,211 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Executive portfolio of Srinivasa Chary Rayabandi — Global Technology Operations, GCC Leadership and Enterprise Transformation.">
-  <meta name="theme-color" content="#14243a">
-  <title>Srinivasa Chary Rayabandi | Executive Portfolio</title>
+  <meta name="description" content="Srinivasa Chary Rayabandi — executive leader in GCC strategy, global technology operations, enterprise transformation and global delivery.">
+  <meta name="theme-color" content="#101b2d">
+  <title>Srinivasa Chary Rayabandi | Global Technology Operations & GCC Leadership</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--navy:#14243a;--navy2:#203954;--gold:#c8a96b;--ink:#1d2938;--muted:#627084;--paper:#f5f7fa;--line:#e2e7ee;--white:#fff}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
-    a{color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
-    .top{background:var(--navy);color:#fff;padding:18px 0;border-bottom:3px solid var(--gold)}
-    .nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
-    .brand{font-size:14px;font-weight:800;letter-spacing:.13em}.navlinks{display:flex;gap:22px;flex-wrap:wrap}
-    .navlinks a{text-decoration:none;color:#dbe3ed;font-size:13px}.navlinks a:hover{color:#fff}
-    .hero{background:linear-gradient(125deg,var(--navy),var(--navy2));color:#fff;padding:88px 0 76px}
-    .eyebrow{color:#e0c58f;text-transform:uppercase;letter-spacing:.19em;font-size:12px;font-weight:750}
-    h1{font-size:clamp(36px,6vw,64px);line-height:1.08;letter-spacing:-.04em;max-width:850px;margin:18px 0}
-    .lead{font-size:clamp(17px,2.2vw,21px);color:#dce5ef;max-width:790px}
-    .tags{display:flex;gap:9px;flex-wrap:wrap;margin:26px 0 32px}
-    .tag{border:1px solid #65758a;border-radius:99px;padding:6px 12px;font-size:12px;color:#eef3f8}
-    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 18px;border-radius:5px;text-decoration:none;font-weight:700;font-size:14px}
-    .primary{background:var(--gold);color:#17263a}.secondary{border:1px solid #8492a5;color:#fff}
-    section{padding:68px 0}.section-head{margin-bottom:28px}.kicker{color:#98753b;text-transform:uppercase;font-size:11px;letter-spacing:.18em;font-weight:800}
-    h2{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:8px 0 10px;color:var(--navy);letter-spacing:-.025em}
-    .intro{max-width:780px;color:var(--muted);margin:0}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .card{background:#fff;border:1px solid var(--line);border-radius:9px;padding:22px;box-shadow:0 5px 20px rgba(20,36,58,.035)}
-    .metric{font-size:35px;font-weight:800;letter-spacing:-.04em;color:var(--navy)}.metric-label{font-size:13px;color:var(--muted)}
-    .two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-    .list{padding-left:19px;margin:12px 0;color:var(--muted)}.list li{margin:7px 0}
-    .timeline{border-left:2px solid #d8c39a;margin:18px 0 0 7px;padding-left:24px}
-    .role{position:relative;margin:0 0 24px}.role:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold);left:-30px;top:8px}
-    .role h3{margin:0;color:var(--navy);font-size:17px}.role .period{font-size:12px;color:#98753b;font-weight:750}
-    .role p{margin:5px 0;color:var(--muted);font-size:14px}
-    .band{background:#eaf0f5}.certs{display:flex;flex-wrap:wrap;gap:10px}.cert{background:#fff;border:1px solid var(--line);padding:10px 14px;border-radius:5px;font-size:13px;font-weight:650}
-    .contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .intro{color:#d3deea}
-    .contact a{color:#f0d49c}.footer{padding:22px 0;background:#0d1a2b;color:#b9c5d3;font-size:12px}
-    @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.hero{padding:65px 0}.navlinks{gap:14px}}
-    @media(max-width:480px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 30px,1100px)}section{padding:52px 0}}
+    :root{--navy:#101b2d;--navy2:#172943;--blue:#31577f;--gold:#c7a46a;--ink:#182437;--muted:#627187;--line:#e2e8ef;--paper:#f5f7fa;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 "DM Sans",Arial,sans-serif}
+    h1,h2,h3,.brand,.stat strong{font-family:Manrope,"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .top{background:var(--navy);color:#fff}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid #ffffff1c}
+    .brand{font-size:13px;letter-spacing:.11em;font-weight:800}.navlinks{display:flex;gap:26px;color:#c7d2df;font-size:12px;font-weight:600}.navlinks a:hover{color:#fff}
+    .hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:76px;align-items:center;padding:76px 0 86px}
+    .eyebrow{font-size:11px;letter-spacing:.19em;text-transform:uppercase;color:var(--gold);font-weight:800}
+    h1{font-size:clamp(40px,5.4vw,67px);line-height:1.08;letter-spacing:-.055em;margin:18px 0 22px;max-width:790px}
+    .hero-sub{font-size:19px;line-height:1.65;color:#d4deea;max-width:760px;margin:0}
+    .position{margin-top:21px;color:#fff;font-size:13px;font-weight:700;letter-spacing:.025em}
+    .hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0 31px}.tag{border:1px solid #52637a;border-radius:3px;padding:6px 10px;color:#dce5ef;font-size:11px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:4px;font-size:12px;font-weight:800;letter-spacing:.025em}.btn-light{background:#fff;color:var(--navy)}.btn-outline{border:1px solid #8190a5;color:#fff}
+    .portrait-wrap{position:relative}.portrait{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 34%;border-radius:5px;box-shadow:22px 22px 0 #c7a46a30}
+    .portrait-caption{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#b9c6d5;margin-top:18px;text-align:right}
+    .proofbar{background:#fff;border-bottom:1px solid var(--line)}.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:24px 0}.proof{padding:4px 25px;border-right:1px solid var(--line)}.proof:first-child{padding-left:0}.proof:last-child{border:0}.proof strong{display:block;font:800 25px Manrope;color:var(--navy);letter-spacing:-.04em}.proof span{font-size:11px;color:var(--muted)}
+    main{padding:76px 0}.section{margin-bottom:82px}.section-head{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:start;margin-bottom:30px}.section-label{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:800;padding-top:9px}.section h2{font-size:clamp(27px,3.2vw,39px);letter-spacing:-.045em;line-height:1.2;margin:0;max-width:800px}.lead{font-size:17px;color:#4f5e72;max-width:870px;margin:0 0 30px}
+    .impact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.impact{background:#fff;border:1px solid var(--line);padding:23px 23px 25px;min-height:154px}.impact strong{display:block;font:800 31px Manrope;color:var(--navy);letter-spacing:-.05em}.impact span{display:block;color:var(--muted);font-size:12px;line-height:1.5;margin-top:8px}
+    .cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cap{background:#fff;border:1px solid var(--line);padding:23px;min-height:180px}.cap-no{font-size:10px;color:var(--gold);font-weight:800;letter-spacing:.15em}.cap h3{font-size:16px;margin:12px 0 8px}.cap p{font-size:12px;color:var(--muted);margin:0}
+    .career{border-top:1px solid var(--line)}.career-row{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:23px 0;border-bottom:1px solid var(--line)}.career-date{font-size:10px;letter-spacing:.1em;color:var(--blue);font-weight:800;padding-top:4px}.career h3{font-size:16px;margin:0 0 3px}.career .role{font-size:12px;font-weight:700;color:#47576c}.career p{font-size:12px;color:var(--muted);margin:8px 0 0;max-width:800px}
+    .cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cred{background:#fff;border:1px solid var(--line);padding:25px}.cred h3{font-size:16px;margin:0 0 14px}.pills{display:flex;flex-wrap:wrap;gap:8px}.pill{background:#f6f8fa;border:1px solid var(--line);padding:7px 10px;font-size:11px;color:#44546a}.cred p{font-size:12px;color:var(--muted);margin:12px 0 0}
+    .recognition{display:grid;grid-template-columns:1fr 1fr;gap:16px}.recognition div{padding:19px 20px;background:#fff;border-left:3px solid var(--gold);font-size:12px;color:#4f5e72}
+    .contact{background:var(--navy);color:#fff;padding:42px 46px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contact h2{font-size:clamp(25px,3vw,35px);max-width:650px;margin:8px 0}.contact p{font-size:13px;color:#cbd5e1;margin:0}.contact-actions{display:flex;flex-direction:column;gap:10px;min-width:190px}
+    footer{padding:26px 0;color:#8793a3;font-size:10px;letter-spacing:.04em}footer .foot{display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr 245px;gap:35px;padding:55px 0}.proof-grid{grid-template-columns:repeat(2,1fr);row-gap:18px}.proof:nth-child(2){border:0}.proof:nth-child(3){padding-left:0}.section-head{grid-template-columns:1fr;gap:8px}.impact-grid,.cap-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.wrap{width:min(100% - 32px,1160px)}.nav{height:65px}.navlinks{display:none}.brand{font-size:11px}.hero{grid-template-columns:1fr;gap:28px;padding:42px 0 52px}.portrait-wrap{grid-row:1;max-width:230px}.portrait{aspect-ratio:1/1;object-position:center 30%}.portrait-caption{text-align:left}.hero-sub{font-size:16px}.proof-grid{padding:19px 0}.proof{padding:4px 12px}.proof strong{font-size:22px}.impact-grid,.cap-grid,.cred-grid,.recognition{grid-template-columns:1fr}.impact{min-height:0}.career-row{grid-template-columns:1fr;gap:5px;padding:19px 0}.contact{padding:30px 24px;display:block}.contact-actions{margin-top:22px}.contact-actions .btn{width:100%}main{padding:52px 0}.section{margin-bottom:60px}footer .foot{display:block}footer .foot span{display:block;margin-top:6px}}
   </style>
 </head>
 <body>
 <header class="top">
-  <div class="wrap nav">
-    <div class="brand">SRINIVASA CHARY RAYABANDI</div>
-    <nav class="navlinks" aria-label="Main navigation">
-      <a href="#profile">Profile</a><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#awards">Awards &amp; Honors</a><a href="#distinctions">Leadership &amp; Global Exposure</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+  <div class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#">SRINIVASA CHARY RAYABANDI</a>
+      <div class="navlinks"><a href="#mandate">LEADERSHIP MANDATE</a><a href="#impact">IMPACT</a><a href="#experience">EXPERIENCE</a><a href="#credentials">CREDENTIALS</a><a href="#contact">CONNECT</a></div>
     </nav>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Global Technology Operations · GCC Leadership · Enterprise Transformation</div>
+        <h1>Building, Transforming &amp; Scaling Global Technology Operations</h1>
+        <p class="hero-sub">I help enterprises build and evolve global technology capabilities — aligning operating models, delivery leadership, talent, governance and financial performance to business priorities.</p>
+        <div class="position">25+ years of global technology, transformation and delivery leadership.</div>
+        <div class="hero-tags">
+          <span class="tag">GCC Strategy &amp; Scale</span><span class="tag">Global Delivery &amp; Operations</span><span class="tag">Vendor-to-Captive Transformation</span><span class="tag">P&amp;L &amp; Portfolio Governance</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-light" href="https://calendly.com/sriini-gcc/30min" target="_blank" rel="noopener">SCHEDULE AN EXECUTIVE CONVERSATION</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/rayabandisrinivasa/" target="_blank" rel="noopener">LINKEDIN PROFILE</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="assets/profile.jpg" alt="Srinivasa Chary Rayabandi">
+        <div class="portrait-caption">Executive Leadership Profile · Hyderabad, India</div>
+      </div>
+    </section>
   </div>
 </header>
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <div class="eyebrow">Executive Leadership Portfolio</div>
-      <h1>Building, Transforming &amp; Scaling Global Technology Operations</h1>
-      <p class="lead">Global technology and transformation leader with 25+ years of experience across GCC leadership, global delivery, enterprise transformation and technology operations.</p>
-      <div class="tags">
-        <span class="tag">GCC Setup &amp; Scale</span><span class="tag">Global Delivery</span><span class="tag">Operating Model Transformation</span><span class="tag">P&amp;L Governance</span>
-      </div>
-      <div class="actions">
-        <a class="btn primary" href="assets/SrinivasaChary_Rayabandi_Resume.pdf">Download Executive Resume (PDF)</a>
-        <a class="btn secondary" href="https://www.linkedin.com/in/rayabandisrinivasa/" target="_blank" rel="noopener">LinkedIn Profile</a>
-	 
-      </div>
-      
-    </div>
-  </section>
 
-  <section id="profile">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">Leadership Profile</div><h2>Enterprise perspective. Global execution. Measurable outcomes.</h2>
-        <p class="intro">Experienced in building and scaling technology delivery capabilities, leading multi-location teams, governing complex portfolios and transforming service delivery models. Combines strategic operating-model thinking with hands-on executive governance and organizational leadership.</p>
-      </div>
-      <div class="two">
-        <div class="card"><h3>Leadership focus</h3><ul class="list">
-          <li>GCC strategy, establishment, growth and maturity</li><li>Global technology operations and delivery leadership</li><li>Vendor-to-captive transition and sourcing transformation</li><li>Enterprise program, portfolio and product governance</li><li>People leadership, capability development and succession</li><li>Financial, commercial and operational performance</li>
-        </ul></div>
-        <div class="card"><h3>Operating strengths</h3><ul class="list">
-          <li>Executive stakeholder alignment across regions</li><li>Cross-functional leadership across business and technology</li><li>Governance, risk, controls and delivery assurance</li><li>Continuous improvement, Agile and flow optimization</li><li>Transformation roadmaps and change leadership</li><li>Partner, vendor and services management</li>
-        </ul></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="impact" class="band">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">Selected Career Impact</div><h2>Scale, transformation and operational performance</h2>
-        <p class="intro">Selected leadership metrics from career experience. Figures should be read in the context of the relevant roles and portfolios.</p>
-      </div>
-      <div class="grid">
-        <div class="card"><div class="metric">200+</div><div class="metric-label">Delivery capability scaled</div></div>
-        <div class="card"><div class="metric">75+</div><div class="metric-label">Application transitions led</div></div>
-        <div class="card"><div class="metric">40+</div><div class="metric-label">Workstreams delivered</div></div>
-        <div class="card"><div class="metric">$25M</div><div class="metric-label">Annual services portfolio accountability</div></div>
-        <div class="card"><div class="metric">$15M+</div><div class="metric-label">Operational savings / optimization impact</div></div>
-        <div class="card"><div class="metric">500+</div><div class="metric-label">Talent onboarded across delivery growth</div></div>
-      </div>
-      <p style="font-size:12px;color:#64748b;margin-top:16px"> .</p>
-    </div>
-  </section>
-
-  <section id="experience">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">Career Journey</div><h2>Leadership across technology and transformation</h2></div>
-      <div class="timeline">
-        <div class="role"><div class="period">NOV 2026 – PRESENT</div><h3>PSP IT Consulting </h3><p><strong>Director – GCC Principal Advisor</strong> · GCC advisory, setup-to-scale strategy and growth.</p></div>
-        <div class="role"><div class="period">APR 2024 – OCT 2026</div><h3>OrgStrata Tech</h3><p><strong>Senior Consultant – Enterprise Transformation</strong> · Enterprise transformation advisory and delivery.</p></div>
-        <div class="role"><div class="period">AUG 2022 – APR 2024</div><h3>IRA SV Realty Ventures / Siddhaya Vyom Engineers</h3><p><strong>Co-Founder &amp; Director</strong> · Venture building and SaaS product prototyping.</p></div>
-        <div class="role"><div class="period">FEB 2022 – JUL 2022</div><h3>Dun &amp; Bradstreet</h3><p><strong>Technical Program Management</strong> · Red transformation program; MVP scope and forecasting improvements.</p></div>
-        <div class="role"><div class="period">JAN 2007 – JAN 2022</div><h3>Ford Motor Company – Global Business &amp; Technology Centre</h3><p><strong>IT Project Manager → IT Delivery Manager → IT Senior Product Manager</strong> · Global technology delivery, capability growth, application transitions, portfolio governance and transformation.</p></div>
-        <div class="role"><div class="period">1997 – 2007</div><h3>Earlier Technology Career</h3><p>Expert Infotech (part-time), Sapient Norman Projects, Clarion Technologies and Tanla Solutions.</p></div>
-      </div>
-      <p style="font-size:12px;color:#64748b"> .</p>
-    </div>
-  </section>
-
-  <section id="awards">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Recognition &amp; Distinction</div>
-        <h2>Awards &amp; Honors</h2>
-        <p class="intro">Recognition earned through technology delivery, business transformation, operational excellence and sustained contribution to the organization.</p>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <h3>Employee Excellence Award</h3>
-          <p class="metric-label">Recognized for individual contribution and excellence in delivery.</p>
-        </div>
-        <div class="card">
-          <h3>Asia Pacific Recognition – B2B Remarketing</h3>
-          <p class="metric-label">Regional recognition for contribution to the B2B Remarketing initiative.</p>
-        </div>
-        <div class="card">
-          <h3>Asia Pacific Recognition – FDSE</h3>
-          <p class="metric-label">Regional recognition for contribution to the Ford Dealer System Europe initiative.</p>
-        </div>
-        <div class="card">
-          <h3>Global IT Operations Award</h3>
-          <p class="metric-label">Recognition for contributions to global IT operations and service delivery.</p>
-        </div>
-        <div class="card">
-          <h3>5-Year Service Award</h3>
-          <p class="metric-label">Recognizing sustained service and commitment.</p>
-        </div>
-        <div class="card">
-          <h3>10- &amp; 15-Year Service Awards</h3>
-          <p class="metric-label">Milestone honors recognizing long-term contribution and commitment at Ford.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <section id="distinctions" class="band">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Beyond the Role</div>
-        <h2>Professional Leadership &amp; Global Exposure</h2>
-        <p class="intro">Community leadership, international collaboration, entrepreneurial experience and contributions to global capability building.</p>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <h3>LinkedIn Group Owner</h3>
-          <p class="metric-label">Owner of <strong>Scrum Practitioners &amp; Scrum Masters</strong>, a professional community with 20,000+ members globally.</p>
-        </div>
-        <div class="card">
-          <h3>International Leadership Experience</h3>
-          <p class="metric-label">Travelled to the US (Dearborn), UK and Germany for global leadership assignments and collaboration.</p>
-        </div>
-        <div class="card">
-          <h3>Entrepreneurship &amp; AI Startup</h3>
-          <p class="metric-label">Co-founded an AI startup and led product and delivery through a successful exit.</p>
-        </div>
-        <div class="card">
-          <h3>GCC Setup Contributions</h3>
-          <p class="metric-label">Contributed to three GCC setups across enterprise sites, supporting capability establishment and growth.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="credentials" class="band">
-    <div class="wrap">
-      <div class="section-head"><div class="kicker">Education &amp; Credentials</div><h2>Professional qualifications</h2></div>
-      <div class="certs">
-        <span class="cert">MSc Computer Science – Silver Medal</span><span class="cert">PMP – Project Management Professional</span><span class="cert">Certified ScrumMaster (CSM)</span><span class="cert">Lean Six Sigma Green Belt</span><span class="cert">ITIL v3 Foundation &amp; Intermediate</span><span class="cert">Agile Product Owner Practitioner</span>
-      </div>
-      <div class="card" style="margin-top:18px"><h3>Education</h3><p style="margin:5px 0;color:#627084">MSc Computer Science, Osmania University · 1998–2000 · First Class Distinction, Silver Medal and Merit Certificate.</p><p style="margin:5px 0;color:#627084">BSc Computer Science, Sai Sudhir · 1994–1997 · First Class.</p></div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="kicker">Connect</div><h2>Let's discuss leadership, transformation and GCC growth.</h2>
-      <p class="intro">For executive leadership conversations, GCC advisory, global delivery and enterprise transformation engagements.</p>
-      <div class="actions" style="margin-top:24px"><a class="btn primary" href="https://www.linkedin.com/in/rayabandisrinivasa/" target="_blank" rel="noopener">Connect on LinkedIn</a>
-
-  <a class="btn secondary" href="https://calendly.com/sriini-gcc/30min">Let's Connect</a> 
-
- 
-
+<div class="proofbar">
+  <div class="wrap proof-grid">
+    <div class="proof"><strong>75+</strong><span>Enterprise application transitions</span></div>
+    <div class="proof"><strong>30% → 70%</strong><span>Vendor-to-captive delivery mix</span></div>
+    <div class="proof"><strong>$25M</strong><span>Annual services portfolio</span></div>
+    <div class="proof"><strong>$15M+</strong><span>Operational savings &amp; optimization</span></div>
+  </div>
 </div>
+
+<main class="wrap">
+  <section class="section" id="mandate">
+    <div class="section-head"><div class="section-label">01 / Leadership mandate</div><h2>Turning technology capability into an enterprise advantage.</h2></div>
+    <p class="lead">A business-led approach to building resilient, scalable and accountable technology organizations. Experience spans GCC/GBS environments, global delivery, enterprise platforms and complex transformation portfolios across North America, Europe and APAC.</p>
+    <div class="cap-grid">
+      <article class="cap"><div class="cap-no">01 — BUILD</div><h3>GCC Strategy, Setup &amp; Scale</h3><p>Capability strategy, location and operating-model considerations, leadership structures, talent ramp-up, governance and transition from provider-led to captive delivery.</p></article>
+      <article class="cap"><div class="cap-no">02 — TRANSFORM</div><h3>Enterprise &amp; Operating-Model Transformation</h3><p>Business and technology alignment, transition strategy, portfolio execution, organizational change, process maturity and measurable value realization.</p></article>
+      <article class="cap"><div class="cap-no">03 — OPERATE</div><h3>Global Technology Operations</h3><p>Multi-region delivery leadership, service performance, risk and controls, vendor management, financial stewardship and continuous improvement.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="impact">
+    <div class="section-head"><div class="section-label">02 / Enterprise impact</div><h2>Leadership measured through scale, control and outcomes.</h2></div>
+    <div class="impact-grid">
+      <div class="impact"><strong>200+</strong><span>Technology delivery capability scaled from an initial team of six.</span></div>
+      <div class="impact"><strong>150+</strong><span>Cross-functional technology organization led across global delivery environments.</span></div>
+      <div class="impact"><strong>500+</strong><span>Professionals onboarded to support capability and delivery growth.</span></div>
+      <div class="impact"><strong>75+</strong><span>Enterprise application transitions and 40+ workstreams delivered.</span></div>
+      <div class="impact"><strong>20+</strong><span>Vendor-to-captive and strategic transition programs across global operations.</span></div>
+      <div class="impact"><strong>$25M</strong><span>Annual services portfolio oversight, with $15M+ cumulative operational savings and optimization impact.</span></div>
+    </div>
+    <p style="font-size:10px;color:#78869a;margin:13px 0 0">Selected career outcomes; scope and metrics reflect roles held across multiple organizations and programs.</p>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="section-head"><div class="section-label">03 / Career experience</div><h2>Progressive leadership across enterprise technology and transformation.</h2></div>
+    <div class="career">
+      <article class="career-row"><div class="career-date">NOV 2026 — PRESENT</div><div><h3>PSP IT Consulting Private Limited</h3><div class="role">Director – GCC Principal Advisor</div><p>GCC advisory and growth, supporting organizations with setup-to-scale strategy and enterprise capability development.</p></div></article>
+      <article class="career-row"><div class="career-date">APR 2024 — OCT 2026</div><div><h3>OrgStrata Tech</h3><div class="role">Senior Consultant – Enterprise Transformation</div><p>Enterprise transformation consulting across business, technology and operating-model priorities.</p></div></article>
+      <article class="career-row"><div class="career-date">AUG 2022 — APR 2024</div><div><h3>IRA SV Realty Ventures / Siddhaya Vyom Engineers</h3><div class="role">Co-Founder &amp; Director</div><p>Co-founded and led venture initiatives, taking five or more SaaS prototypes to MVP readiness in under 90 days.</p></div></article>
+      <article class="career-row"><div class="career-date">FEB 2022 — JUL 2022</div><div><h3>Dun &amp; Bradstreet</h3><div class="role">Technical Program Manager</div><p>Led a major transformation program, achieving 97% MVP scope delivery and improving forecast accuracy by 45%.</p></div></article>
+      <article class="career-row"><div class="career-date">JAN 2007 — JAN 2022</div><div><h3>Ford Motor Company — Global Business &amp; Technology Centre</h3><div class="role">IT Project Manager → IT Delivery Manager → IT Senior Product Manager</div><p>Progressive leadership across global technology delivery, product and portfolio management, application transitions, capability scaling, SAP transformation, financial governance and people development.</p></div></article>
+      <article class="career-row"><div class="career-date">1997 — 2007</div><div><h3>Early Career — Technology &amp; Software Delivery</h3><div class="role">Software Engineering, Project Management &amp; Technology Services</div><p>Experience across Expert Infotech, Sapient, Clarion Technologies and Tanla Solutions, building the foundation in software engineering and delivery leadership.</p></div></article>
+    </div>
+  </section>
+
+  <section class="section" id="credentials">
+    <div class="section-head"><div class="section-label">04 / Credentials &amp; recognition</div><h2>Professional depth, continuous learning and recognition.</h2></div>
+    <div class="cred-grid">
+      <div class="cred"><h3>Professional certifications</h3><div class="pills"><span class="pill">PMP — Active</span><span class="pill">Certified ScrumMaster</span><span class="pill">ITIL v3 Foundation &amp; Intermediate</span><span class="pill">Lean Six Sigma Green Belt</span><span class="pill">Agile Product Owner Practitioner</span></div></div>
+      <div class="cred"><h3>Education</h3><p><strong>MSc Computer Science</strong> — Osmania University, First Class Distinction; Silver Medal and Merit Certificate (Second Position).</p><p><strong>BSc Computer Science</strong> — Sai Sudhir, First Class.</p><p>AI/ML programs — IIIT Hyderabad, 2019.</p></div>
+    </div>
+    <div class="recognition" style="margin-top:16px">
+      <div>Employee Excellence Award and Global IT Operations Award.</div>
+      <div>Asia Pacific recognition for B2B Remarketing and FDSE initiatives.</div>
+      <div>5-, 10- and 15-Year Service Awards at Ford.</div>
+      <div>Founder and moderator of the Scrum Practitioners &amp; Scrum Masters community — 20,000+ members.</div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="contact">
+      <div><div class="eyebrow">Executive dialogue</div><h2>Building the next phase of global technology capability?</h2><p>Available to exchange perspectives on GCC strategy, global delivery, enterprise transformation and technology operations.</p></div>
+      <div class="contact-actions">
+        <a class="btn btn-light" href="https://calendly.com/sriini-gcc/30min" target="_blank" rel="noopener">BOOK A 30-MINUTE CONVERSATION</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/rayabandisrinivasa/" target="_blank" rel="noopener">CONNECT ON LINKEDIN</a>
+      </div>
     </div>
   </section>
 </main>
-<footer class="footer"><div class="wrap">© <span id="year">2026</span> Srinivasa Chary Rayabandi · Executive Leadership Profile</div></footer>
+<footer><div class="wrap foot"><div>© 2026 Srinivasa Chary Rayabandi</div><span>Global Technology Operations · GCC Leadership · Enterprise Transformation</span></div></footer>
 </body>
 </html>
